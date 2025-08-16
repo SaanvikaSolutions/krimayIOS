@@ -108,7 +108,7 @@ function Home({ navigation }) {
                     <HomeOfferBoxText>LIMITED-TIME OFFER! 50% OFF on All Courses </HomeOfferBoxText>
                     <HomeOfferBoxText>[Use Code: LEARN50] - Expires in 24H!</HomeOfferBoxText>
                 </HomeOfferBox> */}
-                <View style={{ paddingHorizontal: 10 }}>
+                {/* <View style={{ paddingHorizontal: 10 }}>
                     <View style={Homestyles.discountCon}>
                         <View style={{ flex: 1 }}>
                             <Text style={Homestyles.discountSubjectTxt}><Text style={Homestyles.discountOfferTxt}>{handleFindPercentage('SUBPRC002')}% offer on</Text> - {handleSendPriceData('SUBPRC002', 'title')}</Text>
@@ -117,7 +117,7 @@ function Home({ navigation }) {
                         </View>
                         <Image source={require('../../Images/Homepage/shoppingdiscount.png')} style={{ width: 80, height: 80, resizeMode: 'contain' }} />
                     </View>
-                </View>
+                </View> */}
 
 
                 {/* home page banner one */}

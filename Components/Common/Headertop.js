@@ -33,7 +33,7 @@ function Headertop() {
                 
                 <HeaderRightCon>
                     {/* <MaterialIcons name="notifications-none" size={25}/> */}
-                    <Feather name="heart" size={23} onPress={()=>navigation.navigate('Wishlist')}/>
+                    {/* <Feather name="heart" size={23} onPress={()=>navigation.navigate('Wishlist')}/> */}
                     <TouchableOpacity activeOpacity={0.3} onPress={()=>navigation.navigate('ProfilesHome')}>
                     <MaterialCommunityIcons name="account-circle-outline" size={28} color={'black'} />
                     </TouchableOpacity>

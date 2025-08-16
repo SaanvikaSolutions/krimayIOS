@@ -18,32 +18,7 @@
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSPhotoLibraryUsageDescription": "This app does not use your photo library directly, but requires permission for potential future features. This app does not access your photo library. Required only for SDK linking compliance.",
-        "NSCameraUsageDescription": "This app does not use your camera directly, but requires permission for potential future features.",
-        "LSApplicationQueriesSchemes": [
-          "tez",
-          "phonepe",
-          "paytmmp",
-          "credpay",
-          "mobikwik",
-          "freecharge",
-          "in.fampay.app",
-          "bhim",
-          "amazonpay",
-          "navi",
-          "kiwi",
-          "payzapp",
-          "jupiter",
-          "omnicard",
-          "icici",
-          "popclubapp",
-          "sbiyono",
-          "myjio",
-          "slice-upi",
-          "bobupi",
-          "shriramone",
-          "indusmobile",
-          "whatsapp"
-        ]
+        "NSCameraUsageDescription": "This app does not use your camera directly, but requires permission for potential future features."
       }
     },
     "android": {

@@ -5,11 +5,11 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import Mylearnings from '../Mylearnings/Mylearnings';
 import Headertop from '../Common/Headertop';
 import Home from '../Home/Home';
-import Price from '../Price/Price';
-import Cartitems from '../Cartitems/Cartitems';
+// import Price from '../Price/Price';
+// import Cartitems from '../Cartitems/Cartitems';
 import Ionicons from 'react-native-vector-icons/Ionicons';
 import MaterialCommunityIcons from 'react-native-vector-icons/MaterialCommunityIcons';
-import Wishlist from '../Wishlist/Wishlist';
+// import Wishlist from '../Wishlist/Wishlist';
 import Signin from '../Signin/Signin';
 import Signup from '../Signup/Signup';
 import { useSelector } from 'react-redux';
@@ -66,7 +66,7 @@ const Tabnavigator = () => (
                 tabBarActiveTintColor: 'white',
                 tabBarIcon: ({ focused, color, size }) => <MaterialCommunityIcons name="newspaper-variant-multiple-outline" size={22} color={color} />
             }} />
-        <Tab.Screen name="Price" component={Price}
+        {/* <Tab.Screen name="Price" component={Price}
             options={{
                 title: 'Pricing',
                 tabBarActiveTintColor: 'white',
@@ -77,7 +77,7 @@ const Tabnavigator = () => (
                 title: 'Cart',
                 tabBarActiveTintColor: 'white',
                 tabBarIcon: ({ focused, color, size }) => <MaterialCommunityIcons name="cart-outline" size={22} color={color} />
-            }} />
+            }} /> */}
     </Tab.Navigator>
 );
 
@@ -94,7 +94,7 @@ function ConditionalNav(){
                     (isAuthed && uid !== '') === true ?
                         <>
                             <Stack.Screen name="Dashboard" component={Tabnavigator} options={{ headerShown: false }} />
-                            <Stack.Screen name="Wishlist" component={Wishlist} options={{
+                            {/* <Stack.Screen name="Wishlist" component={Wishlist} options={{
                                 headerStyle:{
                                     backgroundColor:'#2148c0',
                                 },
@@ -105,7 +105,7 @@ function ConditionalNav(){
                                 },
                                 headerTitleAlign:'center',
                                 headerTintColor:'white'
-                            }}/>
+                            }}/> */}
                             <Stack.Screen name="Subjectintro" component={Subjectintro} options={{
                                 header:()=><Headertop/>
                             }}/>
