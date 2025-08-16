@@ -1,0 +1,62 @@
+import { StyleSheet } from "react-native";
+
+export const PriceStyles = StyleSheet.create({
+    PriceCon:{
+         backgroundColor:'white',
+        display:'flex',
+        flexDirection:'column',
+        padding:15 ,
+        gap:15,
+        flexGrow:1
+       
+    },
+    PriceCard:{
+        minHeight:200,
+        width:'100%',
+        backgroundColor:'#ebf7ff',
+        borderRadius:10,
+        borderWidth:1,
+        borderColor:'#5ebfff',
+        padding:10,
+        position:'relative'
+    },
+    PricePoints:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        gap:5
+    },
+    PriceStartBtn:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        justifyContent:'center',
+        height:40,
+        borderRadius:5,
+        backgroundColor:'#004ab3',
+        marginTop:10,
+        marginBottom:10
+    },
+    showPercentageText:{
+        fontWeight:500,
+        color:'#118e00',
+        fontSize:11,
+    },
+    subjectName:{
+        fontWeight:500,
+        textTransform:'capitalize',
+        color:'#003a8d',
+        fontSize:14,
+        marginTop:5
+    },
+    subjectNameTag:{
+        fontSize:10,
+        color:'#2f2f2f'
+    },
+    subjectCost:{
+        fontSize:18,
+        color:'black',
+        fontWeight:600,
+        marginTop:10
+    }
+});

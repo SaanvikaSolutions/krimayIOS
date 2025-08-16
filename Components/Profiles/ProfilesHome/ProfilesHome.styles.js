@@ -1,0 +1,97 @@
+import { StyleSheet } from "react-native";
+
+export const ProfileStyles = StyleSheet.create({
+    //profile back
+    profileBack:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        gap:2,
+    },
+    //profile header
+    profileHeader:{
+        padding:20,
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        backgroundColor:'white',
+        gap:15
+    },
+    ProfileLetter:{
+        textTransform:'capitalize',
+        fontWeight:500,
+        color:'#2148c0',
+        fontSize:16
+    },
+    profileImgcard:{
+        width:50,
+        height:50,
+        backgroundColor:'#EFF1FA',
+        borderRadius:'50%',
+        display:'flex',
+        flexDirection:'column',
+        alignItems:'center',
+        justifyContent:'center'
+    },
+    profileUserCon:{
+        flex:1,
+    },
+    profileUserName:{
+        fontSize:14,
+        textTransform:'capitalize',
+        fontWeight:500,
+        color:'black',
+    },
+    profileUserEmail:{
+        fontSize:11,
+        color:'grey'
+    },
+    // line
+    userUnderLine:{
+        width:'90%',
+        margin:'auto',
+        height:1,
+        backgroundColor:'#2148c0'
+    },
+
+    // features
+    profileCon:{
+        flex:1,
+        backgroundColor:'white'
+    },
+    featuresCon:{
+        minHeight:100,
+        width:'100%',
+        backgroundColor:"#EFF1FA",
+        padding:10,
+        borderRadius:15,
+        display:'flex',
+        flexDirection:'column',
+        gap:5
+    },
+    eachFeature:{
+        display:'flex',
+        flexDirection:'row',
+        minHeight:50,
+        borderBottomWidth:1,
+        borderBottomColor:'white',
+        alignItems:'center',
+        justifyContent:'space-between'
+    },
+    eachFeatureInner:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',gap:10
+    },
+    eachFeatureText:{
+        fontSize:14
+    },
+    logoutBtn:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        padding:10,
+        backgroundColor:'white',
+        justifyContent:'center'
+    }
+});

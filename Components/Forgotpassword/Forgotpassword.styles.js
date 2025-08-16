@@ -1,0 +1,51 @@
+import { StyleSheet } from "react-native";
+
+export const PasswordStyles = StyleSheet.create({
+    fgpcon:{
+        flex:1,
+        backgroundColor:'white',
+        padding:10,
+        display:'flex',
+        flexDirection:'column',
+        alignItems:'center',
+        justifyContent:'center'
+    },
+    fpgMobileInput:{
+        backgroundColor:'white',
+        borderWidth:1,
+        borderRadius:5,
+        borderColor:'#afafafff',
+        padding:10,
+        fontSize:14,
+        minWidth:100,
+        width:'100%',
+        textAlign:'center',
+        color:'black'
+    },
+    fgpBtn:{
+        padding:10,
+        borderRadius:5,
+        backgroundColor:'#2148c0',
+        width:100,
+        display:'flex',
+        flexDirection:'column',
+        alignItems:'center',
+        justifyContent:'center',
+        margin:'auto',
+        marginTop:15
+    },
+    fgpBtnTxt:{
+        fontSize:14,
+        textTransform:'capitalize',
+        color:'white',
+        fontWeight:500,
+    },
+    fgplabel:{
+        fontSize:12,
+        textTransform:'capitalize',
+        textAlign:'left',
+        width:'100%',
+        marginTop:10,
+        marginBottom:3
+    }
+});
